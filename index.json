@@ -355,6 +355,27 @@
         "integration"
       ],
       "version": "1.2.39"
+    },
+    {
+      "id": "jinghan.xingchi-relay",
+      "name": {
+        "default": "Xingchi Relay",
+        "zh-CN": "星池专用插件"
+      },
+      "description": {
+        "default": "Xingchi Chat-to-Responses gateway with configurable client headers.",
+        "zh-CN": "星池 Responses 专用网关：Chat 协议转换、客户端请求头档位、并行工具映射、历史折叠、加密配置和请求监控。默认本地端口8791。"
+      },
+      "repository": "https://github.com/chenjing1855/xingchi-relay-plugin",
+      "version": "0.1.2",
+      "license": "MIT",
+      "author": "jinghan",
+      "homepage": "https://github.com/chenjing1855/xingchi-relay-plugin",
+      "tags": [
+        "provider",
+        "integration",
+        "ui"
+      ]
     }
   ]
 }
